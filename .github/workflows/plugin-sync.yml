@@ -44,7 +44,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Open an issue when the fork needs attention
         if: steps.merge.outputs.conflicts == 'yes' || steps.merge.outputs.builds == 'no'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const title = "Plugin fork needs a rebase onto upstream";
